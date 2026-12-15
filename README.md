@@ -29,7 +29,7 @@
 * **Milestone 3 (Weeks 11–14):** Expand to NGN/KES corridors, publish automated compliance & invoice audit tools, and release Celo developer integration guides.
 
 ## Organization & Links
-* **Organization:** Huizhi Technology (Hong Kong) Limited
+* **Organization:** Hongkong huizhi Technology Development Limited
 * **Website:** https://www.huizhipay.com
 * **Repository:** https://github.com/Paullaw102/huizhi-celo-settlement-sdk
 * **License:** MIT
