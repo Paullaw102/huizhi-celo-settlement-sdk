@@ -1,0 +1,16 @@
+{
+  "name": "@huizhipay/celo-escrow-sdk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read-only helper to inspect HuizhiEscrow orders and guardian configuration on Celo Mainnet",
+  "scripts": {
+    "check-order": "ts-node checkOrderStatus.ts"
+  },
+  "dependencies": {
+    "ethers": "^6.13.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "ts-node": "^10.9.2"
+  }
+}
