@@ -1,5 +1,13 @@
 # Huizhi Settlement Bridge (HSB) — Celo B2B Stablecoin Escrow & Compliance SDK
 
+# HuizhiPay Engineering
+
+Non-custodial B2B payment routing, EMV 3DS2 risk orchestration, and micro-batch settlement SDKs for underserved SMEs across Asia, Africa, and emerging corridors.
+
+- **Web**: https://www.huizhipay.com
+- **Core Rails**: Deterministic CREATE2 split contracts, KYT/AML hooks, and multi-rail off-ramp orchestration
+- **Boundaries**: Software middleware only — no fund custody, no pooled balances, no private-key hosting
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Network: Celo Mainnet](https://img.shields.io/badge/Celo-Mainnet%20Verified-35D07F)](https://celoscan.io/address/0xf9127A8753f6250C654E3732deF107990f58f26d)
 
