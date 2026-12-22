@@ -2,7 +2,7 @@
 
 
 
-- **Web**: https://www.huizhipay.com
+- **Web**: https://www.huizhipay.hk
 - **Core Rails**: Deterministic CREATE2 split contracts, KYT/AML hooks, and multi-rail off-ramp orchestration
 - **Boundaries**: Software middleware only — no fund custody, no pooled balances, no private-key hosting
 
