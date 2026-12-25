@@ -1,7 +1,8 @@
 import { ethers } from "ethers";
 
 const CELO_MAINNET_RPC = process.env.CELO_MAINNET_RPC_URL || "https://forno.celo.org";
-const ESCROW_CONTRACT_ADDRESS = "0xf9127A8753f6250C654E3732deF107990f58f26d";
+const ESCROW_CONTRACT_ADDRESS =
+  process.env.CELO_ESCROW_CONTRACT_ADDRESS || "0x8841fBF36Fe3D8E38D00BbD00E092Bfff01F6dD8";
 const DEFAULT_ORDER_ID =
   "0x6875697a68695f6d61696e6e65745f746573745f303030303030303030303031";
 
@@ -47,7 +48,7 @@ export async function inspectCeloEscrowOrder(orderId: string = DEFAULT_ORDER_ID)
       tokenSymbol = sym;
       tokenDecimals = Number(dec);
     } catch {
-      // 若外部 RPC 瞬时波动，保留原始代币合约地址与默认精度
+      // Fallback to raw token address and default decimals on transient RPC errors
     }
   }
 
